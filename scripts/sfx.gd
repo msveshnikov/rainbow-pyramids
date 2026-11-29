@@ -1,5 +1,5 @@
 extends Node
-## Sound effects and music. All files are CC0, see assets/CREDITS.md.
+## Sound effects and music. See assets/CREDITS.md.
 
 const A := "res://assets/audio/"
 const GROUPS := {
